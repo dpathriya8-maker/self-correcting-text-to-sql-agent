@@ -1,0 +1,9 @@
+data/*.db
+data/*.sqlite
+bird/
+*.zip
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+*.exe

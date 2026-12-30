@@ -1,0 +1,74 @@
+{
+  "n_questions": 498,
+  "baseline_EX": 0.4497991967871486,
+  "agent_EX": 0.5321285140562249,
+  "agent_EX_lenient": 0.5401606425702812,
+  "agent_soft_f1": 0.5454519509314539,
+  "pass@k": {
+    "1": 0.4582329317269076,
+    "2": 0.5622489959839357,
+    "3": 0.6086345381526105,
+    "5": 0.6586345381526104
+  },
+  "pass^k": {
+    "1": 0.45823293172690766,
+    "2": 0.3542168674698795,
+    "3": 0.29658634538152606,
+    "5": 0.2248995983935743
+  },
+  "R_VES": 50.68963711936731,
+  "VES_original": 62.637390373410724,
+  "mean_latency_s": 46.73643861234127,
+  "mean_llm_calls": 9.837349397590362,
+  "share_needing_repair": 0.5321285140562249,
+  "schema_linking_recall": 0.967904953145917,
+  "error_classes": {
+    "wrong_aggregate_value": 71,
+    "wrong_column_count": 54,
+    "empty_result": 32,
+    "too_few_rows": 18,
+    "wrong_values_same_shape": 23,
+    "too_many_rows": 12,
+    "column_order_only": 2,
+    "ambiguous_column": 1,
+    "null_result": 10,
+    "no_such_column": 7,
+    "rounding_or_type_only": 2,
+    "syntax_error": 1
+  },
+  "likely_false_negatives": 4,
+  "EX_by_difficulty": {
+    "simple": {
+      "n": 148,
+      "baseline": 0.5878378378378378,
+      "agent": 0.6756756756756757
+    },
+    "moderate": {
+      "n": 249,
+      "baseline": 0.43373493975903615,
+      "agent": 0.5180722891566265
+    },
+    "challenging": {
+      "n": 101,
+      "baseline": 0.2871287128712871,
+      "agent": 0.3564356435643564
+    }
+  },
+  "mean_distinct_sql_per_question": 4.1305220883534135,
+  "share_all_candidates_identical": 0.0,
+  "mean_tables_kept": 3.6867469879518073,
+  "accuracy_by_path": {
+    "baseline": 0.5,
+    "direct": 0.4899598393574297,
+    "minimal": 0.4598393574297189,
+    "join": 0.4497991967871486,
+    "cte": 0.39156626506024095
+  },
+  "config": {
+    "plan_mode": "multi",
+    "link_mode": "hybrid"
+  },
+  "config_name": "E_multi_plan_hybrid",
+  "model": "qwen2.5-coder:7b",
+  "hours": 6.9430948288573155
+}

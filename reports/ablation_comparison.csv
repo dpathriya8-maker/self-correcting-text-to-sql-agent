@@ -1,0 +1,4 @@
+config,agent EX,baseline EX,fixed,broke,pass@5,pass^5,distinct SQL / q,all 5 identical,tables kept,linking recall,R-VES,calls / q,latency s
+C_no_planner,0.5,0.44,4,1,0.56,0.36,2.84,0.2,4.1,0.967,47.1,6.58,13.9
+D_multi_plan,0.52,0.44,5,1,0.7,0.22,4.02,0.0,4.1,0.967,48.1,9.32,44.2
+E_multi_plan_hybrid,0.56,0.46,6,1,0.74,0.18,4.1,0.0,3.64,0.947,54.3,9.28,42.5

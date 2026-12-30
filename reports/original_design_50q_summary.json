@@ -1,0 +1,57 @@
+{
+  "n_questions": 50,
+  "baseline_EX": 0.46,
+  "agent_EX": 0.38,
+  "agent_EX_lenient": 0.38,
+  "agent_soft_f1": 0.3878787878787879,
+  "pass@k": {
+    "1": 0.384,
+    "2": 0.38799999999999996,
+    "3": 0.392,
+    "5": 0.4
+  },
+  "pass^k": {
+    "1": 0.384,
+    "2": 0.38,
+    "3": 0.38,
+    "5": 0.38
+  },
+  "R_VES": 33.774637192855025,
+  "VES_original": 50.62681111533538,
+  "mean_latency_s": 37.194120939360005,
+  "mean_llm_calls": 8.62,
+  "share_needing_repair": 0.34,
+  "schema_linking_recall": 0.9666666666666667,
+  "error_classes": {
+    "wrong_aggregate_value": 9,
+    "wrong_column_count": 7,
+    "empty_result": 6,
+    "too_few_rows": 1,
+    "too_many_rows": 1,
+    "wrong_values_same_shape": 2,
+    "no_such_column": 4,
+    "null_result": 1
+  },
+  "likely_false_negatives": 0,
+  "EX_by_difficulty": {
+    "simple": {
+      "n": 15,
+      "baseline": 0.6,
+      "agent": 0.4666666666666667
+    },
+    "moderate": {
+      "n": 25,
+      "baseline": 0.4,
+      "agent": 0.36
+    },
+    "challenging": {
+      "n": 10,
+      "baseline": 0.4,
+      "agent": 0.3
+    }
+  },
+  "model": "qwen2.5-coder:7b",
+  "n_samples": 5,
+  "max_repairs": 2,
+  "seed": 42
+}

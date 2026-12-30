@@ -1,0 +1,9 @@
+# pip install -r requirements.txt
+langgraph>=1.0
+ollama>=0.4
+pandas
+numpy
+matplotlib
+pytest
+streamlit>=1.45
+sentence-transformers   # only for link_mode="hybrid" in the BIRD evaluation
