@@ -12,6 +12,13 @@ Ask a database a question in plain English. The agent writes the SQL, runs it, f
 
 *The demo above uses a scripted stand-in model, so it runs without a GPU. The first SQL is wrong on purpose to show the repair loop.*
 
+## The project in 20 seconds
+
+<p>
+<img src="docs/demo.gif" width="49%" alt="Animation: a query fails on a wrong column name, the agent reads the error and repairs it, then scores 53.2% on 498 questions">
+<a href="docs/poster.png"><img src="docs/poster.png" width="49%" alt="Poster: the problem, what I built and the result. The agent gets 53.2% right on 498 questions, against 45.0% for a single prompt"></a>
+</p>
+
 ## The problem
 
 A language model can write SQL that looks right but fails: it invents a column, joins too many tables, or returns nothing. One prompt gives no chance to notice. This agent runs its own SQL and uses the result to correct itself.
