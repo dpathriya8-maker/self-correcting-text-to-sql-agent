@@ -1,3 +1,5 @@
+![An agent that fixes its own SQL: 53 questions fixed, 12 broken, out of 498](docs/cover.png)
+
 # Self-Correcting Text-to-SQL Agent
 
 Ask a database a question in plain English. The agent writes the SQL, runs it, fixes its own errors and returns the answer.
